@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week Day Selector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-labelledby="week-heading">
+      <div class="card-header">
+        <div>
+          <p class="eyebrow">Weekly Schedule</p>
+          <h1 id="week-heading">Select a day</h1>
+        </div>
+        <p class="subtitle">Click the calendar icon near any day to highlight it.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Day</th>
+              <th scope="col">Action</th>
+            </tr>
+          </thead>
+          <tbody id="daysTableBody">
+            <tr data-day="Sunday">
+              <td class="day-name">Sunday</td>
+              <td>
+                <button class="calendar-btn" type="button" aria-label="Select Sunday">
+                  <span class="calendar-icon" aria-hidden="true">📅</span>
+                </button>
+              </td>
+            </tr>
+            <tr data-day="Monday">
+              <td class="day-name">Monday</td>
+              <td>
+                <button class="calendar-btn" type="button" aria-label="Select Monday">
+                  <span class="calendar-icon" aria-hidden="true">📅</span>
+                </button>
+              </td>
+            </tr>
+            <tr data-day="Tuesday">
+              <td class="day-name">Tuesday</td>
+              <td>
+                <button class="calendar-btn" type="button" aria-label="Select Tuesday">
+                  <span class="calendar-icon" aria-hidden="true">📅</span>
+                </button>
+              </td>
+            </tr>
+            <tr data-day="Wednesday">
+              <td class="day-name">Wednesday</td>
+              <td>
+                <button class="calendar-btn" type="button" aria-label="Select Wednesday">
+                  <span class="calendar-icon" aria-hidden="true">📅</span>
+                </button>
+              </td>
+            </tr>
+            <tr data-day="Thursday">
+              <td class="day-name">Thursday</td>
+              <td>
+                <button class="calendar-btn" type="button" aria-label="Select Thursday">
+                  <span class="calendar-icon" aria-hidden="true">📅</span>
+                </button>
+              </td>
+            </tr>
+            <tr data-day="Friday">
+              <td class="day-name">Friday</td>
+              <td>
+                <button class="calendar-btn" type="button" aria-label="Select Friday">
+                  <span class="calendar-icon" aria-hidden="true">📅</span>
+                </button>
+              </td>
+            </tr>
+            <tr data-day="Saturday">
+              <td class="day-name">Saturday</td>
+              <td>
+                <button class="calendar-btn" type="button" aria-label="Select Saturday">
+                  <span class="calendar-icon" aria-hidden="true">📅</span>
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
